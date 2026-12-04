@@ -12,6 +12,7 @@
 \voffset = - .5 in
 \hsize = 7.5 in
 \vsize = 10 in
+\raggedbottom
 
 \emergencystretch = 5 pt
 
@@ -34,6 +35,7 @@
 \def\xpbody#1{\vtop{\hsize 6.5 in #1} \hskip .2 in}
 \def\xptitle#1#2{{\sansbiggerbold\uppercase{#1} }{\sansbigger . #2} \vskip .4\baselineskip}
 \def\xptitlelong#1#2{\leftline{\sansbiggerbold\uppercase{#1}} \vskip .2\baselineskip \leftline{\sansbigger #2} \vskip .8\baselineskip}
+\def\xptitletwo#1#2#3{\leftline{\sansbiggerbold\uppercase{#1}} \vskip .2\baselineskip \leftline{\sansbigger #2} \leftline{\sansbigger #3} \vskip .8\baselineskip}
 \def\xpbul#1{\item{-}#1 \vskip .5\baselineskip}
 
 
@@ -55,9 +57,7 @@ Technology leader, software engineer and product development professional with e
 
 \xprow
 {\xpcell{2022}{--}{present}{
-        \xptitlelong{AT\&T}{Senior Principal Software Engineering \ (2025 -- Present)}
-        \leftline{\sansbigger Director of Technology \ (2022 -- 2025)}
-        \vskip .8\baselineskip
+        \xptitletwo{AT\&T}{Senior Principal Software Engineering \ (2025 -- Present)}{Director of Technology \ (2022 -- 2025)}
         \xpbul{Built and led full-stack teams modernizing mission-critical AT\&T Business platforms, improving security and delivery.}
         \xpbul{Own target architecture for Commerce and Authorization, aligning global product, engineering and platform teams.}
         \xpbul{Review project architectures; facilitate tradeoffs, diagrams, platform standards and cross-team design alignment.}
